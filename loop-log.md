@@ -17,3 +17,4 @@
 - 2026-11-30 — Fix first: 'regex-too-strict' (4/10 cases) — not case #10 just because it's the most recent.
 - 2026-12-07 — Fix first: 'regex-too-strict' (4/10 cases) — not case #10 just because it's the most recent.
 - 2026-12-15 — Fix first: 'regex-too-strict' (4/10 cases) — not case #10 just because it's the most recent.
+- 2026-12-21 — Fix first: 'regex-too-strict' (4/10 cases) — not case #10 just because it's the most recent.
